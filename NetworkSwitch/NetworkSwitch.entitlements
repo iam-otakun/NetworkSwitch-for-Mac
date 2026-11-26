@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Deliberately not sandboxed in this GitHub-distributed build:
+	     the shared ~/.network-switch.conf lives in the real home
+	     directory (the SwiftBar plugin and the Windows app read it
+	     there), and switching shells out to /usr/sbin/networksetup
+	     with an administrator prompt — neither fits a sandbox
+	     container. Same reasoning as the NASA APOD standalone. -->
+</dict>
+</plist>
