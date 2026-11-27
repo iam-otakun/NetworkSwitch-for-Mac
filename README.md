@@ -1,3 +1,7 @@
+> **This repository has moved / 本仓库已迁移** — development continues in [**NetworkSwitch**](https://github.com/iam-otakun/NetworkSwitch), where the macOS and Windows editions live together from v2.0.0 on. This repository is archived and kept for history only. / 后续开发已转到 [NetworkSwitch](https://github.com/iam-otakun/NetworkSwitch)：macOS 与 Windows 两端自 v2.0.0 起同住一个仓库。本仓库已归档，仅作历史留存。
+
+---
+
 # NetworkSwitch for Mac
 
 A native macOS menu bar app for switching network profiles (manual gateway/DNS configurations) with one click — with live up/down speeds in the menu bar, per-profile Direct/Overseas exits, proxy toggles, and a traffic details window with a live bar chart.
